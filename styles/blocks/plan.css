@@ -1,0 +1,10 @@
+.plan {
+  text-align: center;
+  margin-top: 210px;
+}
+
+.plan__description {
+  opacity: 0.7;
+  margin-bottom: 60px;
+}
+

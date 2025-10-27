@@ -1,0 +1,90 @@
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  height: var(--button-height);
+  padding-inline: 77px;
+  font-weight: 600;
+  color: var(--color-light);
+  background-color: var(--color-accent);
+  box-shadow: var(--shadow-btn);
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+
+  &:active {
+    transform: scale(1.01);
+  }
+}
+
+.button--transparent {
+  color: var(--color-accent-alt);
+  border: solid 1px var(--color-accent-alt);
+  border-radius: var(--border-radius-large);
+  background-color: transparent;
+  box-shadow: none;
+  height: var(--button-height-small);
+  padding-inline: 45px;
+  font-weight: 500;
+
+  &:hover {
+    color: var(--color-light);
+    background-color: var(--color-accent-alt);
+    box-shadow: 0 0 10px var(--color-accent);
+  }
+}
+
+.button--sign-in {
+  background-color: transparent;
+  color: var(--color-dark);
+  box-shadow: none;
+  padding-inline: 20px;
+}
+
+.button--circle {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  border-radius: var(--border-radius-large);
+  border: none;
+  background-color: var(--color-accent);
+  color: var(--color-light);
+  cursor: pointer;
+  
+  &:hover {
+    transform: scale(1.05);
+  }
+
+  &:active {
+    transform: scale(1.01);
+  }
+}
+
+.button--circle--transparent {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  border-radius: var(--border-radius-large);
+  border: none;
+  background-color: transparent;
+  border: 2px solid var(--color-accent);
+  color: var(--color-dark);
+  cursor: pointer;
+
+  &:hover {
+    color: var(--color-light);
+    background-color: var(--color-accent);
+    box-shadow: 0 0 10px var(--color-accent);
+    transform: scale(1.05);
+  }
+
+  &:active {
+    transform: scale(1.01);
+  }
+}

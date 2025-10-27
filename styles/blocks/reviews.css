@@ -1,0 +1,30 @@
+.reviews {
+  margin-top: 124px;
+  overflow-x: hidden;
+  text-align: center;
+  padding: 20px;
+}
+
+.reviews__description {
+  margin-top: 20px;
+  margin-bottom: 60px;
+}
+
+.reviews__slide {
+  color: #DDE0E4;
+}
+
+.reviews__active-switch {
+  color: var(--color-accent);
+}
+
+.reviews__slide svg:nth-child(1) {
+  color: var(--color-accent);
+}
+
+.reviews__switch {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 60px;
+}

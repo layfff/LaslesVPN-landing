@@ -1,0 +1,67 @@
+.reviews__cards {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  column-gap: 50px;
+  text-align: left;
+  transform: translateX(7%);
+}
+
+.reviews__card {
+  flex: 1 1 300px;
+  border: var(--border);
+  border-radius: var(--border-radius);
+  padding: 30px;
+}
+
+.reviews__card--active {
+  border: 2px solid var(--color-accent);
+}
+
+.reviews__card-account {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.reviews__card-account-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 20px;
+}
+
+.reviews__card-account-stars {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 10px;
+}
+
+.reviews__card svg *[fill] {
+  fill: #FEA250 !important;
+}
+
+.reviews__card svg *[stroke] {
+  stroke: initial !important;
+}
+
+@media (max-width: 1023px) {
+  .reviews__cards {
+    flex-direction: column;
+    transform: translateX(0%);
+    margin-inline: 20px;
+    row-gap: 30px;
+  }
+}
+
+@media (max-width: 425px) {
+  .reviews__cards {
+    margin-inline: 10px;
+  }
+  
+  .reviews__card {
+    padding: 10px;
+  }
+}

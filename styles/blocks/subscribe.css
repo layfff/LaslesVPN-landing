@@ -1,0 +1,35 @@
+.subscribe {
+  margin-top: 65px;
+  transform: translateY(50%);
+}
+
+.subscribe__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--color-light);
+  border-radius: var(--border-radius);
+  padding: 58px 70px;
+  box-shadow: var(--shadow);
+}
+
+.subscribe__text {
+  max-width: 410px;
+}
+
+.subscribe__description {
+  opacity: 0.7;
+  margin-top: 20px;
+}
+
+@media (max-width: 1023px) {
+  .subscribe__inner {
+    text-align: center;
+    flex-direction: column;
+    row-gap: 20px;
+  }
+
+  .subscribe__button {
+    padding-inline: 20px;
+  }
+}

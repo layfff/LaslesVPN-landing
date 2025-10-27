@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./styles/styles.css">
+  <title>LaslesVPN</title>
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner container">
+      <a href="/index.html" class="header__logo logo">
+        <img src="./images/logo.svg" 
+          alt="LaslesVPN" 
+          class="logo__image" 
+          loading="lazy"
+          width="148" height="36">
+
+        <nav class="header__menu hidden-mobile">
+          <ul class="header__menu-list">
+            <li class="header__menu-list-item">
+              <a href="#" class="header__menu-link">About</a>
+            </li>
+
+            <li class="header__menu-list-item">
+              <a href="#" class="header__menu-link">Features</a>
+            </li>
+
+            <li class="header__menu-list-item">
+              <a href="#" class="header__menu-link">Pricing</a>
+            </li>
+
+            <li class="header__menu-list-item">
+              <a href="#" class="header__menu-link">Testimonials</a>
+            </li>
+
+            <li class="header__menu-list-item">
+              <a href="#" class="header__menu-link">Help</a>
+            </li>
+          </ul>
+        </nav>
+
+        <button class="header__burger-button burger-button visible-mobile" onclick="mobileOverlay.showModal()">
+          <span class="visually-hidden">Open navigation menu</span>
+          <svg width="30" height="30" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M133.333 600H666.667" stroke="black" stroke-width="66.6667" stroke-linecap="round" />
+            <path d="M133.333 400H666.667" stroke="black" stroke-width="66.6667" stroke-linecap="round" />
+            <path d="M133.333 200H666.667" stroke="black" stroke-width="66.6667" stroke-linecap="round" />
+          </svg>
+        </button>
+        <div class="header__account hidden-mobile">
+          <button class="header__button button button--sign-in">Sign In</button>
+          <button class="header__button button button--transparent">Sign Up</button>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <main class="content">
+    <section class="welcome">
+      <div class="welcome__inner container">
+        <div class="welcome__top">
+          <div class="welcome__text">
+            <h1 class="welcome__title">Want anything to be easy with <span>LaslesVPN.</span></h1>
+            <p class="welcome__description">
+              Provide a network for all your needs with ease and fun using <span class="accent-word">LaslesVPN</span> discover interesting features from us.
+            </p>
+
+            <button class="welcome__button button">Get Started</button>
+          </div>
+
+          <img 
+          src="./images/welcome-img.png" 
+          alt="" 
+          class="welcome__image" 
+          loading="lazy"
+          width="611" height="382">
+        </div>
+
+        <div class="welcome__bottom">
+          <div class="welcome__statistics">
+            <div class="welcome__icon-wrapper">
+              <img 
+              src="./images/icons/user.svg" 
+              alt="" 
+              class="welcome__icon"
+              loading="lazy"
+              width="16" height="18">
+            </div>
+            <div class="welcome__text-statistics">
+              <h4 class="welcome__number">90+</h4>
+              <p class="welcome__label">Users</p>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="welcome__statistics">
+            <div class="welcome__icon-wrapper">
+              <img 
+              src="./images/icons/location.svg" 
+              alt="" 
+              class="welcome__icon"
+              loading="lazy"
+              width="16" height="18">
+            </div>
+            <div class="welcome__text-statistics">
+              <h4 class="welcome__number">30+</h4>
+              <p class="welcome__label">Locations</p>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="welcome__statistics">
+            <div class="welcome__icon-wrapper">
+              <img 
+              src="./images/icons/server.svg" 
+              alt="" 
+              class="welcome__icon"
+              loading="lazy"
+              width="16" height="18">
+            </div>
+            <div class="welcome__text-statistics">
+              <h4 class="welcome__number">50+</h4>
+              <p class="welcome__label">Servers</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="features__inner container">
+        <img src="./images/features-img.png" 
+        alt="" 
+        class="features__image"
+        loading="lazy"
+        width="508" height="414">
+
+        <div class="features__text">
+          <h2 class="features__title">We Provide Many Features You Can Use</h2>
+          <p class="features__description">
+            You can explore the features that we provide with fun and have their own functions each feature.
+          </p>
+
+          <ul class="features__list">
+            <li class="features__list-item">
+              <img src="./images/icons/check.svg" alt="" loading="lazy" class="features__list-item-icon">
+
+              <span class="features__list-item-text">Powerfull online protection.</span>
+            </li>
+
+            <li class="features__list-item">
+              <img src="./images/icons/check.svg" alt="" loading="lazy" class="features__list-item-icon">
+
+              <span class="features__list-item-text">Internet without borders.</span>
+            </li>
+
+            <li class="features__list-item">
+              <img src="./images/icons/check.svg" alt="" loading="lazy" class="features__list-item-icon">
+
+              <span class="features__list-item-text">Supercharged VPN</span>
+            </li>
+
+            <li class="features__list-item">
+              <img src="./images/icons/check.svg" alt="" loading="lazy" class="features__list-item-icon">
+              
+              <span class="features__list-item-text">No specific time limits.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="plan">
+      <div class="plan__inner container">
+        <h2 class="plan__title">Choose Your Plan</h2>
+        <p class="plan__description">Let's choose the package that is best for you and explore it happily and cheerfully.</p>
+
+        <div class="plan__cards">
+          <article class="plan__card">
+            <img 
+            src="./images/plan-card-img.png" 
+            alt="" 
+            class="plan__card-image"
+            width="144" height="165">
+            <h3 class="plan__card-title">Free Plan</h3>
+    
+            <ul class="plan__card-list">
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+                
+                <span class="plan__card-list-item-text">Unlimited Bandwitch</span>
+              </li>
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+                
+                <span class="plan__card-list-item-text">Encrypted Connection</span>
+              </li>
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+                
+                <span class="plan__card-list-item-text">No Traffic Logs</span>
+              </li>
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+                
+                <span class="plan__card-list-item-text">Works on All Devices</span>
+              </li>
+            </ul>
+    
+            <h4 class="plan__card-price">Free</h4>
+            <button class="plan__card-button button--transparent button">Select</button>
+          </article>
+  
+          <article class="plan__card">
+            <img 
+            src="./images/plan-card-img.png" 
+            alt="" 
+            class="plan__card-image"
+            width="144" height="165">
+            <h3 class="plan__card-title">Standard Plan</h3>
+    
+            <ul class="plan__card-list">
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+                
+                <span class="plan__card-list-item-text">Unlimited Bandwitch</span>
+              </li>
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+                
+                <span class="plan__card-list-item-text">Encrypted Connection</span>
+              </li>
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+                
+                <span class="plan__card-list-item-text">Yes Traffic Logs</span>
+              </li>
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+                
+                <span class="plan__card-list-item-text">Works on All Devices</span>
+              </li>
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+                
+                <span class="plan__card-list-item-text">Connect Anyware</span>
+              </li>
+            </ul>
+    
+            <h4 class="plan__card-price">$9 <span class="plan__card-price--month">/ mo</span></h4>
+            <button class="plan__card-button button--transparent button">Select</button>
+          </article>
+  
+          <article class="plan__card card--active">
+            <img 
+            src="./images/plan-card-img.png" 
+            alt="" 
+            class="plan__card-image"
+            width="144" height="165">
+            <h3 class="plan__card-title">Premium Plan</h3>
+    
+            <ul class="plan__card-list">
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+
+                <span class="plan__card-list-item-text">Unlimited Bandwitch</span>
+              </li>
+
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+
+                <span class="plan__card-list-item-text">Encrypted Connection</span>
+              </li>
+
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+
+                <span class="plan__card-list-item-text">Yes Traffic Logs</span>
+              </li>
+
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+
+                <span class="plan__card-list-item-text">Works on All Devices</span>
+              </li>
+
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+
+                <span class="plan__card-list-item-text">Connect Anyware</span>
+              </li>
+
+              <li class="plan__card-list-item">
+                <img src="./images/icons/check-transparent.svg" alt="" class="plan__card-list-item-image">
+
+                <span class="plan__card-list-item-text">Get New Features</span>
+              </li>
+            </ul>
+    
+            <h4 class="plan__card-price">$12 <span class="plan__card-price--month">/ mo</span></h4>
+            <button class="play__card-button-active button">Select</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="network">
+      <div class="network__inner container">
+        <div class="network__top">
+          <h2 class="network__title">Huge Global Network <br> of Fast VPN</h2>
+          <p class="network__description">See <span class="accent-word">LaslesVPN</span> everywhere to make it easier for you when you move <br> locations.</p>
+
+          <img 
+          src="./images/network-img.png" 
+          alt="" 
+          class="network__image"
+          loading="lazy"
+          width="1060" height="537">
+        </div>
+
+        <div class="network__partners">
+          <h2 class="visually-hidden">Our Partners</h2>
+          <img 
+            src="./images/partners-logo/netflix.svg" 
+            alt="Netflix" 
+            class="network__partners-logo"
+            loading="lazy"
+            width="190" height="60">
+
+          <img 
+            src="./images/partners-logo/reddit.svg" 
+            alt="Reddit" 
+            class="network__partners-logo"
+            loading="lazy"
+            width="190" height="60">
+
+          <img 
+            src="./images/partners-logo/amazon.svg" 
+            alt="Amazon" 
+            class="network__partners-logo"
+            loading="lazy"
+            width="190" height="60">
+
+          <img 
+            src="./images/partners-logo/discord.svg" 
+            alt="Discord" 
+            class="network__partners-logo"
+            loading="lazy"
+            width="190" height="60">
+
+          <img 
+            src="./images/partners-logo/spotify.svg" 
+            alt="Spotify" 
+            class="network__partners-logo"
+            loading="lazy"
+            width="190" height="60">
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="reviews__inner">
+        <h2 class="reviews__title">Trusted by Thousands of <br> Happy Customer</h2>
+        <p class="reviews__description">These are the stories of our customers who have joined us with great <br> pleasure when using this crazy feature.</p>
+
+        <div class="reviews__cards">
+          <article class="reviews__card reviews__card--active">
+            <div class="reviews__card-account">
+              <div class="reviews__card-account-info">
+                <img 
+                src="./images/accounts-avatar/first.png" 
+                alt="avarar" 
+                class="reviews__card-avatar"
+                loading="lazy"
+                width="50" height="50">
+
+                <div class="reviews__card-account-info-name">
+                  <h3 class="reviews__account-name">Viezh Robert</h3>
+                  <p class="reviews__account-location">Warsaw, Poland</p>
+                </div>
+              </div>
+
+              <div class="reviews__card-account-stars">
+                <h4 class="reviews__card-account-stars-number">4.5</h4>
+                <svg width="14" height="13" viewBox="0 0 14 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12.8059 4.45001L8.83873 3.87344L7.06529 0.278131C7.01685 0.179693 6.93716 0.100006 6.83873 0.0515683C6.59185 -0.0703067 6.29185 0.0312558 6.16841 0.278131L4.39498 3.87344L0.427788 4.45001C0.318413 4.46563 0.218413 4.51719 0.141851 4.59532C0.0492908 4.69045 -0.00171392 4.81844 4.3978e-05 4.95117C0.00180188 5.08389 0.0561785 5.21048 0.151226 5.30313L3.02154 8.10157L2.34341 12.0531C2.32751 12.1451 2.33768 12.2396 2.37278 12.326C2.40787 12.4125 2.46648 12.4873 2.54196 12.5422C2.61744 12.597 2.70677 12.6296 2.79982 12.6362C2.89287 12.6428 2.98592 12.6233 3.06841 12.5797L6.61685 10.7141L10.1653 12.5797C10.2622 12.6313 10.3747 12.6484 10.4825 12.6297C10.7544 12.5828 10.9372 12.325 10.8903 12.0531L10.2122 8.10157L13.0825 5.30313C13.1606 5.22657 13.2122 5.12657 13.2278 5.01719C13.27 4.74376 13.0794 4.49063 12.8059 4.45001Z" fill="#FEA250"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="reviews__card-content">
+              <p class="reviews__card-paragraph">“Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPN always the best”.</p>
+            </div>
+          </article>
+          
+          <article class="reviews__card">
+            <div class="reviews__card-account">
+              <div class="reviews__card-account-info">
+                <img 
+                src="./images/accounts-avatar/second.png" 
+                alt="avarar" 
+                class="reviews__card-avatar"
+                loading="lazy"
+                width="50" height="50">
+
+                <div class="reviews__card-account-info-name">
+                  <h3 class="reviews__account-name">Yessica Christy</h3>
+                  <p class="reviews__account-location">Shanxi, China</p>
+                </div>
+              </div>
+
+              <div class="reviews__card-account-stars">
+                <h4 class="reviews__card-account-stars-number">4.5</h4>
+                <svg width="14" height="13" viewBox="0 0 14 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12.8059 4.45001L8.83873 3.87344L7.06529 0.278131C7.01685 0.179693 6.93716 0.100006 6.83873 0.0515683C6.59185 -0.0703067 6.29185 0.0312558 6.16841 0.278131L4.39498 3.87344L0.427788 4.45001C0.318413 4.46563 0.218413 4.51719 0.141851 4.59532C0.0492908 4.69045 -0.00171392 4.81844 4.3978e-05 4.95117C0.00180188 5.08389 0.0561785 5.21048 0.151226 5.30313L3.02154 8.10157L2.34341 12.0531C2.32751 12.1451 2.33768 12.2396 2.37278 12.326C2.40787 12.4125 2.46648 12.4873 2.54196 12.5422C2.61744 12.597 2.70677 12.6296 2.79982 12.6362C2.89287 12.6428 2.98592 12.6233 3.06841 12.5797L6.61685 10.7141L10.1653 12.5797C10.2622 12.6313 10.3747 12.6484 10.4825 12.6297C10.7544 12.5828 10.9372 12.325 10.8903 12.0531L10.2122 8.10157L13.0825 5.30313C13.1606 5.22657 13.2122 5.12657 13.2278 5.01719C13.27 4.74376 13.0794 4.49063 12.8059 4.45001Z" fill="#FEA250"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="reviews__card-content">
+              <p class="reviews__card-paragraph">“I like it because I like to travel far and still can connect with high speed.”.</p>
+            </div>
+          </article>
+          
+          <article class="reviews__card">
+            <div class="reviews__card-account">
+              <div class="reviews__card-account-info">
+                <img 
+                src="./images/accounts-avatar/trinity.png" 
+                alt="avarar" 
+                class="reviews__card-avatar"
+                loading="lazy"
+                width="50" height="50">
+
+                <div class="reviews__card-account-info-name">
+                  <h3 class="reviews__account-name">Kim Young Jou</h3>
+                  <p class="reviews__account-location">Seoul, South Korea</p>
+                </div>
+              </div>
+
+              <div class="reviews__card-account-stars">
+                <h4 class="reviews__card-account-stars-number">4.5</h4>
+                <svg width="14" height="13" viewBox="0 0 14 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12.8059 4.45001L8.83873 3.87344L7.06529 0.278131C7.01685 0.179693 6.93716 0.100006 6.83873 0.0515683C6.59185 -0.0703067 6.29185 0.0312558 6.16841 0.278131L4.39498 3.87344L0.427788 4.45001C0.318413 4.46563 0.218413 4.51719 0.141851 4.59532C0.0492908 4.69045 -0.00171392 4.81844 4.3978e-05 4.95117C0.00180188 5.08389 0.0561785 5.21048 0.151226 5.30313L3.02154 8.10157L2.34341 12.0531C2.32751 12.1451 2.33768 12.2396 2.37278 12.326C2.40787 12.4125 2.46648 12.4873 2.54196 12.5422C2.61744 12.597 2.70677 12.6296 2.79982 12.6362C2.89287 12.6428 2.98592 12.6233 3.06841 12.5797L6.61685 10.7141L10.1653 12.5797C10.2622 12.6313 10.3747 12.6484 10.4825 12.6297C10.7544 12.5828 10.9372 12.325 10.8903 12.0531L10.2122 8.10157L13.0825 5.30313C13.1606 5.22657 13.2122 5.12657 13.2278 5.01719C13.27 4.74376 13.0794 4.49063 12.8059 4.45001Z" fill="#FEA250"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="reviews__card-content">
+              <p class="reviews__card-paragraph">“This is very unusual for my business that currently requires a virtual private network that has high security.”</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="reviews__switch container">
+          <div class="reviews__slide">
+            <svg width="45" height="15" viewBox="0 0 45 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M7.55721 14.9998C7.53816 14.9999 7.51909 15 7.5 15C7.48091 15 7.46184 14.9999 7.44279 14.9998H6.9469V14.9799C3.06303 14.6968 0 11.4561 0 7.5C0 3.54389 3.06303 0.30319 6.9469 0.0200851V0H7.5H37.0841V0.011337C37.2218 0.00381182 37.3604 0 37.5 0C41.6421 0 45 3.35786 45 7.5C45 11.6421 41.6421 15 37.5 15C37.3604 15 37.2218 14.9962 37.0841 14.9887V14.9998H7.55721Z" fill="#F53838"/>
+            </svg>
+
+            <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="7.5" cy="7.5" r="7.5" fill="#DDE0E4"/>
+            </svg>
+
+            <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="7.5" cy="7.5" r="7.5" fill="#DDE0E4"/>
+            </svg>
+
+            <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="7.5" cy="7.5" r="7.5" fill="#DDE0E4"/>
+            </svg>
+          </div>
+
+          <div class="reviews__slide-buttons">
+            <button class="reviews__button button--circle--transparent" type="button">
+              <svg width="20" height="18" viewBox="0 0 20 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18.75 7.50156H3.925L8.4625 2.05157C8.67467 1.79629 8.77675 1.46719 8.74628 1.13666C8.7158 0.806128 8.55527 0.501239 8.3 0.289065C8.04473 0.0768921 7.71563 -0.0251853 7.3851 0.00528938C7.05456 0.035764 6.74967 0.196295 6.5375 0.451565L0.2875 7.95156C0.245451 8.01122 0.207849 8.07389 0.175 8.13907C0.175 8.20157 0.175 8.23907 0.0875002 8.30157C0.0308421 8.44489 0.0011764 8.59745 0 8.75156C0.0011764 8.90568 0.0308421 9.05824 0.0875002 9.20156C0.0875002 9.26406 0.0874998 9.30157 0.175 9.36407C0.207849 9.42924 0.245451 9.49191 0.2875 9.55157L6.5375 17.0516C6.65503 17.1927 6.8022 17.3061 6.96856 17.3839C7.13491 17.4617 7.31636 17.5019 7.5 17.5016C7.79207 17.5021 8.07511 17.4004 8.3 17.2141C8.42657 17.1091 8.5312 16.9803 8.60789 16.8348C8.68458 16.6894 8.73183 16.5303 8.74692 16.3665C8.76202 16.2028 8.74466 16.0377 8.69586 15.8807C8.64705 15.7237 8.56775 15.5779 8.4625 15.4516L3.925 10.0016H18.75C19.0815 10.0016 19.3995 9.86987 19.6339 9.63545C19.8683 9.40103 20 9.08309 20 8.75156C20 8.42004 19.8683 8.1021 19.6339 7.86768C19.3995 7.63326 19.0815 7.50156 18.75 7.50156Z" fill="#F53838"/>
+            </svg>
+
+            </button>
+            <button class="reviews__button button--circle" type="button">
+              <svg width="20" height="18" viewBox="0 0 20 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1.25 7.50156H16.075L11.5375 2.05157C11.3253 1.79629 11.2232 1.46719 11.2537 1.13666C11.2842 0.806128 11.4447 0.501239 11.7 0.289065C11.9553 0.0768921 12.2844 -0.0251853 12.6149 0.00528938C12.9454 0.035764 13.2503 0.196295 13.4625 0.451565L19.7125 7.95156C19.7545 8.01122 19.7922 8.07389 19.825 8.13907C19.825 8.20157 19.825 8.23907 19.9125 8.30157C19.9692 8.44489 19.9988 8.59745 20 8.75156C19.9988 8.90568 19.9692 9.05824 19.9125 9.20156C19.9125 9.26406 19.9125 9.30157 19.825 9.36407C19.7922 9.42924 19.7545 9.49191 19.7125 9.55157L13.4625 17.0516C13.345 17.1927 13.1978 17.3061 13.0314 17.3839C12.8651 17.4617 12.6836 17.5019 12.5 17.5016C12.2079 17.5021 11.9249 17.4004 11.7 17.2141C11.5734 17.1091 11.4688 16.9803 11.3921 16.8348C11.3154 16.6894 11.2682 16.5303 11.2531 16.3665C11.238 16.2028 11.2553 16.0377 11.3041 15.8807C11.3529 15.7237 11.4322 15.5779 11.5375 15.4516L16.075 10.0016H1.25C0.91848 10.0016 0.600536 9.86987 0.366116 9.63545C0.131695 9.40103 0 9.08309 0 8.75156C0 8.42004 0.131695 8.1021 0.366116 7.86768C0.600536 7.63326 0.91848 7.50156 1.25 7.50156Z" fill="white"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="subscribe">
+      <div class="subscribe__inner container">
+        <div class="subscribe__text">
+          <h2 class="subscribe__title">Subscribe Now for Get Special Features!</h2>
+          <p class="subscribe__description">Let's subscribe with us and find the fun.</p>
+        </div>
+        <a href="#" class="subscribe__button button">Subscribe Now</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <div class="footer__brand">
+        <img 
+        src="./images/logo.svg" 
+        alt="LaslesVPN" 
+        class="footer__logo logo"
+        loading="lazy"
+        width="149" height="36">
+
+        <p class="footer__description">
+          <span class="accent-word">LaslesVPN</span> is a private virtual network that has unique features and has high security.
+        </p>
+
+        <div class="footer__socials">
+          <a href="#" class="footer__socials-link">
+            <img 
+            src="./images/icons/socials/facebook.svg" 
+            alt="Facebook"
+            class="footer__socials-image"
+            loading="lazy"
+            >
+          </a>
+
+          <a href="#" class="footer__socials-link">
+            <img 
+            src="./images/icons/socials/twitter.svg" 
+            alt="Facebook"
+            class="footer__socials-image"
+            loading="lazy"
+            >
+          </a>
+
+          <a href="#" class="footer__socials-link">
+            <img 
+            src="./images/icons/socials/instagram.svg" 
+            alt="Facebook"
+            class="footer__socials-image"
+            loading="lazy"
+            >
+          </a>
+        </div>
+
+        <p class="footer__copyright">©2020LaslesVPN</p>
+      </div>
+      <nav class="footer__navigation">
+        <ul class="footer__list footer__product-list">
+          <h3 class="footer__list-title">Product</h3>
+          <li class="footer__product-list-item">
+            <a href="#" class="footer__product-list-item-link">Download</a>
+          </li>
+
+          <li class="footer__product-list-item">
+            <a href="#" class="footer__product-list-item-link">Pricing</a>
+          </li>
+
+          <li class="footer__product-list-item">
+            <a href="#" class="footer__product-list-item-link">Locations</a>
+          </li>
+
+          <li class="footer__product-list-item">
+            <a href="#" class="footer__product-list-item-link">Server</a>
+          </li>
+
+          <li class="footer__product-list-item">
+            <a href="#" class="footer__product-list-item-link">Countries</a>
+          </li>
+
+          <li class="footer__product-list-item">
+            <a href="#" class="footer__product-list-item-link">Blog</a>
+          </li>
+        </ul>
+
+        <ul class="footer__list footer__engage-list">
+          <h3 class="footer__list-title">Engage</h3>
+          <li class="footer__engage-list-item">
+            <a href="#" class="footer__engage-list-item-link">LaslesVPN ?</a>
+          </li>
+
+          <li class="footer__engage-list-item">
+            <a href="#" class="footer__engage-list-item-link">FAQ</a>
+          </li>
+
+          <li class="footer__engage-list-item">
+            <a href="#" class="footer__engage-list-item-link">Tutorials</a>
+          </li>
+
+          <li class="footer__engage-list-item">
+            <a href="#" class="footer__engage-list-item-link">About Us</a>
+          </li>
+
+          <li class="footer__engage-list-item">
+            <a href="#" class="footer__engage-list-item-link">Privacy Policy</a>
+          </li>
+
+          <li class="footer__engage-list-item">
+            <a href="#" class="footer__engage-list-item-link">Terms of Service</a>
+          </li>  
+        </ul>
+
+        <ul class="footer__list footer__earn-money-list">
+          <h3 class="footer__list-title">Earn Money</h3>
+          <li class="footer__earn-money-list-item">
+            <a href="#" class="footer__earn-money-list-item-link">Affiliate</a>
+          </li>
+
+          <li class="footer__earn-money-list-item">
+            <a href="#" class="footer__earn-money-list-item-link">Become Partner</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <dialog class="mobile-overlay" id="mobileOverlay">
+    <form class="mobile-overlay__close-button-wrapper" method="dialog">
+      <button
+        class="mobile-overlay__close-button cross-button"
+        type="submit"
+      >
+        <span class="visually-hidden">Close navigation menu</span>
+        <svg width="30" height="30" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M223.029 543.03C213.657 552.403 213.657 567.597 223.029 576.97C232.402 586.342 247.598 586.342 256.971 576.97L223.029 543.03ZM416.97 416.97C426.342 407.597 426.342 392.403 416.97 383.03C407.597 373.658 392.403 373.658 383.03 383.03L416.97 416.97ZM383.03 383.03C373.658 392.403 373.658 407.597 383.03 416.97C392.403 426.342 407.597 426.342 416.97 416.97L383.03 383.03ZM576.97 256.97C586.342 247.598 586.342 232.402 576.97 223.029C567.597 213.657 552.403 213.657 543.03 223.029L576.97 256.97ZM416.97 383.03C407.597 373.658 392.403 373.658 383.03 383.03C373.658 392.403 373.658 407.597 383.03 416.97L416.97 383.03ZM543.03 576.97C552.403 586.342 567.597 586.342 576.97 576.97C586.342 567.597 586.342 552.403 576.97 543.03L543.03 576.97ZM383.03 416.97C392.403 426.342 407.597 426.342 416.97 416.97C426.342 407.597 426.342 392.403 416.97 383.03L383.03 416.97ZM256.971 223.029C247.598 213.657 232.402 213.657 223.029 223.029C213.657 232.402 213.657 247.598 223.029 256.97L256.971 223.029ZM256.971 576.97L416.97 416.97L383.03 383.03L223.029 543.03L256.971 576.97ZM416.97 416.97L576.97 256.97L543.03 223.029L383.03 383.03L416.97 416.97ZM383.03 416.97L543.03 576.97L576.97 543.03L416.97 383.03L383.03 416.97ZM416.97 383.03L256.971 223.029L223.029 256.97L383.03 416.97L416.97 383.03Z" fill="black" />
+        </svg>
+      </button>
+    </form>
+    <div class="mobile-overlay__body">
+      <ul class="mobile-overlay__list">
+        <li class="mobile-overlay__item">
+          <a class="mobile-overlay__link" href="/">About</a>
+        </li>
+        <li class="mobile-overlay__item">
+          <a class="mobile-overlay__link" href="/">Features</a>
+        </li>
+        <li class="mobile-overlay__item">
+          <a class="mobile-overlay__link" href="/">Pricing</a>
+        </li>
+        <li class="mobile-overlay__item">
+          <a class="mobile-overlay__link" href="/">Testimonials</a>
+        </li>
+        <li class="mobile-overlay__item">
+          <a class="mobile-overlay__link" href="/">Help</a>
+        </li>
+      </ul>
+    </div>
+  </dialog>
+</body>
+</html>

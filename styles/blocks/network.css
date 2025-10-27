@@ -1,0 +1,42 @@
+.network {
+  margin-top: 150px;
+}
+
+.network__inner {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.network__description {
+  margin-top: 20px;
+  margin-bottom: 155px;
+  opacity: 0.7;
+}
+
+.network__partners {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 47px;
+  margin-top: 109px;
+}
+
+.network__partners-logo {
+  filter: contrast(0);
+  opacity: 0.5;
+}
+
+@media (max-width: 1023px) {
+  .network__image {
+    height: auto;
+  }
+
+  .network__partners {
+    flex-direction: column;
+    row-gap: 20px;
+  }
+}

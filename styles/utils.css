@@ -1,0 +1,58 @@
+.container {
+  max-width: calc(var(--container-width) + var(--container-padding-x) * 2);
+  margin-inline: auto;
+  padding-inline: var(--container-padding-x);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
+.divider {
+  width: 1px;
+  height: 125px;
+  background: #E5E7EB;
+  margin: 0 48px;
+  border-radius: 1px;
+}
+
+.accent-word {
+  font-weight: 500;
+}
+
+.visible-mobile {
+  display: none;
+}
+
+.hidden-mobile {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .visible-mobile {
+    display: block;
+  }
+
+  .hidden-mobile {
+    display: none;
+  }
+}
+
+@media (min-width: 769px) {
+  .visible-mobile {
+    display: none;
+  }
+
+  .hidden-mobile {
+    display: block;
+  }
+}
